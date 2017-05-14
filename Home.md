@@ -17,6 +17,6 @@ Spark aggregates itself should have two phase as in original spark since our dat
 TODO:
 - [ ] partition split
 - [ ] coprocessor for plan: translate spark plan to coprocessor request
-- [ ] finish aggregates(almost down)
+- [ ] finish aggregates(almost done)
 - [ ] finish filter
 - [ ] sort and limit
