@@ -16,17 +16,24 @@ Spark aggregates itself should have two phase as in original spark since our dat
 
 TODO:
 Phase 1
+
 - [ ] partition split
 - [ ] coprocessor for plan: translate spark plan to coprocessor request
 - [ ] finish aggregates(almost done)
 - [ ] finish filter
+
 Phase 2
+
 - [ ] How to integrate with existing stats & cbo of spark
 - [ ] Choose index based on stats
+
 Phase 3
+
 - [ ] sort and limit
 - [ ] Sort Merge Join
 - [ ] Consume order if pk
+
 Phase 4
+
 - [ ] Write and create table?
 - [ ] Test with streaming
