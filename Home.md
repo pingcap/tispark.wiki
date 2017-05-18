@@ -20,3 +20,9 @@ TODO:
 - [ ] finish aggregates(almost done)
 - [ ] finish filter
 - [ ] sort and limit
+- [ ] Sort Merge Join
+- [ ] Consume order if pk
+- [ ] Choose index based on stats
+- [ ] How to integrate with existing stats & cbo of spark
+- [ ] Write and create table?
+- [ ] Test with streaming
