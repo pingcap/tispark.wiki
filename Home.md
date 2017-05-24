@@ -22,6 +22,7 @@ Phase 1
 - [ ] coprocessor for plan: translate spark plan to coprocessor request
 - [ ] finish aggregates(almost done)
 - [ ] finish filter
+- [ ] implement key to range convert besides long
 
 Phase 2
 
