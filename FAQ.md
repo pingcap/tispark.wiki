@@ -1,3 +1,0 @@
-# TiSpark FAQ
-
-## test
