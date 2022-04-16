@@ -35,6 +35,6 @@ Delete data from TiDB with TiSpark (ORDERS table)
 
 | Count(*)    | Data size | Task/Executor number         | Times(s) |
 | ----------- | --------- | ---------------------------- | -------- |
-| 1,500,000   | 164M      | 1/24                         | 31       |
-| 15,000,000  | 1.7G      | 3/24                         | 386      |
+| 1,500,000   | 164M      | 3/24                         | 31       |
+| 15,000,000  | 1.7G      | 5/24                         | 386      |
 | 150,000,000 | 17G       | 33/6(24 Executors cause OOM) | 3225     |
