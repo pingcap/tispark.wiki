@@ -38,3 +38,13 @@ Delete data from TiDB with TiSpark (ORDERS table)
 | 1,500,000   | 164M      | 3/24                         | 31       |
 | 15,000,000  | 1.7G      | 5/24                         | 269      |
 | 150,000,000 | 17G       | 33/24 | 3225     |
+
+## Select Benchmark
+Select with TPCH 22 queries and table scan
+
+| Query                | DataSize | TiSpark(s) | Spark JDBC(s) |
+| -------------------- | -------- | ---------- | ------------- |
+| TPC-H 22 queries     | 1G       | 131        | 157           |
+| TPC-H 22 queries     | 10G      |            |               |
+| select * from orders | 164M     | 5          | 10            |
+| select * from orders | 1.7G     |            |               |
