@@ -46,6 +46,6 @@ Select with TPCH 22 queries and table scan
 | Query                | DataSize | TiSpark(s) | Spark JDBC(s) |
 | -------------------- | -------- | ---------- | ------------- |
 | TPC-H 22 queries     | 1G       | 131        | 157           |
-| TPC-H 22 queries     | 10G      |            |               |
+| TPC-H 22 queries     | 10G      | 424        |               |
 | select * from orders | 164M     | 5          | 10            |
-| select * from orders | 1.7G     |            |               |
+| select * from orders | 1.7G     | 14         | 89            |
