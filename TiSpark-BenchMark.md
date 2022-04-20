@@ -49,5 +49,10 @@ Select with TPCH 22 queries and table scan
 | TPC-H 22 queries     | 10G      | 424        | 1793 ( q21 OOM )         |
 | select * from orders | 164M     | 5          | 10            |
 | select * from orders | 1.7G     | 14         | 89            |
->- Spark JDBC uses default config without `partitionColumn, lowerBound, upperBound` to partition the table
->-  TiSpark will partition the table for us automatically
+
+- Spark JDBC uses default config without `partitionColumn, lowerBound, upperBound` to partition the table
+-  TiSpark will partition the table for us automatically
+
+
+***
+> If you want to do a benchmark for TiSpark，[here](https://github.com/shiyuhang0/TiSpark-benchmark) is a reference (Chinese only for now)
