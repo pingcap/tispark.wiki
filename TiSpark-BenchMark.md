@@ -9,7 +9,7 @@ TiDB 5.4.0: 3 TiDB + 3 TiKV + 1PD (TiDB and PD are in the same machine)
 
 Spark 3.0.3 StandAlone: 1 master + 3 worker
 
-Parallel Number : 3*8 = 24
+Parallel Number = CPU cores = 3*8 = 24
 ```
 ## Write Benchmark
 
