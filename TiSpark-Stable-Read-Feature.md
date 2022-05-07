@@ -25,7 +25,9 @@ TiSpark support stale read with a new configuration `spark.tispark.tidb_snapshot
 - config `spark.tispark.tidb_snapshot` in spark-default.conf 
 - or you can config when you submit application `spark-submit --conf spark.tispark.tidb_snapshot="2016-10-08 16:45:26"`
 #### use with java/scala code
-you can config `spark.tispark.tidb_snapshot` with different time before every SQL. To quit stale read, just config with `spark.conf.set("spark.tispark.tidb_snapshot", "")`
+you can config `spark.tispark.tidb_snapshot` with different timestamp before every SQL to read different snapshot
+
+To quit stale read, just config with `spark.conf.unset("spark.tispark.tidb_snapshot")` or `spark.conf.set("spark.tispark.tidb_snapshot", "")`
 ```
 spark.conf.set("spark.tispark.tidb_snapshot", "2021-02-01 00:00:05")
 spark.sql("select * from test.t")
