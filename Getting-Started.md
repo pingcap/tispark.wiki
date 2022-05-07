@@ -15,17 +15,17 @@ The latest version of TiSpark is 2.5.0
 ## Use TiSpark >= 2.5
 > Take the use of spark-shell for example
 
-### Setup
-Add the following configuration in `spark-defaults.conf`
+### Start spark-shell
+TO use Tispark in Spark shell
+
+1. Add the following configuration in `spark-defaults.conf`
 ```
 spark.sql.extensions  org.apache.spark.sql.TiExtensions
 spark.tispark.pd.addresses  ${your_pd_adress}
 spark.sql.catalog.tidb_catalog  org.apache.spark.sql.catalyst.catalog.TiCatalog
 spark.sql.catalog.tidb_catalog.pd.addresses  ${your_pd_adress}
 ```
-
-### Start spark-shell
-Use Tispark in Spark shell with the --jars option:
+2. Start spark-shell with the --jars option
 
 ```
 spark-shell --jars tispark-assembly-{version}.jar
@@ -74,15 +74,17 @@ See [here](./docs/delete_userguide.md) for more details.
 ## Use TiSpark 2.4.x
 > Take the use of spark-shell for example
 
-### Setup
-Add the following configuration in `spark-defaults.conf`
+### Start spark-shell
+TO use Tispark in Spark shell
+
+1. Add the following configuration in `spark-defaults.conf`
 ```
 spark.sql.extensions  org.apache.spark.sql.TiExtensions
 spark.tispark.pd.addresses  ${your_pd_adress}
+spark.sql.catalog.tidb_catalog  org.apache.spark.sql.catalyst.catalog.TiCatalog
+spark.sql.catalog.tidb_catalog.pd.addresses  ${your_pd_adress}
 ```
-
-### Start spark-shell
-Use Tispark in Spark shell with the --jars option:
+2. Start spark-shell with the --jars option
 
 ```
 spark-shell --jars tispark-assembly-{version}.jar
