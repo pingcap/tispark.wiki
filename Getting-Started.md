@@ -1,8 +1,8 @@
-# What is TiSpark
+## What is TiSpark
 
 TiSpark is a third-party jar package for Spark that provides the ability to read/write TiKV
 
-# How to choose the TiSpark version
+## How to choose TiSpark version
 
 The latest version of TiSpark is 2.5.0
 
@@ -12,7 +12,7 @@ The latest version of TiSpark is 2.5.0
 | 2.4.x-scala_2.12 | 5.x，4.x             | 2.4.x         | 2.12          |
 | 2.5.x            | 5.x，4.x             | 3.0.x，3.1.x   | 2.12          |
 
-# Use TiSpark >= 2.5
+## Use TiSpark >= 2.5
 > Take the use of spark-shell for example
 
 ### Setup
@@ -63,9 +63,10 @@ customerDF.write
 See [here](./docs/datasource_api_userguide.md) for more details.
 
 ### Delete with TiSpark
-TiSpark master supports DELETE
+You can use Spark SQL to delete from TiKV (Tispark master support)
 
 ```
 spark.sql("use tidb_catalog")
 spark.sql("delete from ${database}.${table} where xxx").show
 ```
+See [here](./docs/delete_userguide.md) for more details.
