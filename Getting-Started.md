@@ -70,3 +70,50 @@ spark.sql("use tidb_catalog")
 spark.sql("delete from ${database}.${table} where xxx").show
 ```
 See [here](./docs/delete_userguide.md) for more details.
+
+## Use TiSpark 2.4.x
+> Take the use of spark-shell for example
+
+### Setup
+Add the following configuration in `spark-defaults.conf`
+```
+spark.sql.extensions  org.apache.spark.sql.TiExtensions
+spark.tispark.pd.addresses  ${your_pd_adress}
+```
+
+### Start spark-shell
+Use Tispark in Spark shell with the --jars option:
+
+```
+spark-shell --jars tispark-assembly-{version}.jar
+```
+
+### Read with TiSpark
+You can use Spark SQL to read from TiKV
+```scala
+spark.sql("select count(*) from ${database}.${table}").show
+```
+
+### Write with TiSpark
+You can use Spark DataSource API to write to TiKV and guarantees ACID(INSERT statement is not supported yet)
+
+```scala
+val tidbOptions: Map[String, String] = Map(
+  "tidb.addr" -> "127.0.0.1",
+  "tidb.password" -> "",
+  "tidb.port" -> "4000",
+  "tidb.user" -> "root",
+  "spark.tispark.pd.addresses" -> "127.0.0.1:2379"
+)
+
+val customerDF = spark.sql("select * from customer limit 100000")
+
+customerDF.write
+.format("tidb")
+.option("database", "tpch_test")
+.option("table", "cust_test_select")
+.options(tidbOptions)
+.mode("append")
+.save()
+```
+See [here](./docs/datasource_api_userguide.md) for more details.
