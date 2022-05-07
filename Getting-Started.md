@@ -60,7 +60,7 @@ customerDF.write
 .mode("append")
 .save()
 ```
-See [here](./docs/datasource_api_userguide.md) for more details.
+See [here](https://github.com/pingcap/tispark/blob/master/docs/datasource_api_userguide.md) for more details.
 
 ### Delete with TiSpark
 You can use Spark SQL to delete from TiKV (Tispark master support)
@@ -69,7 +69,7 @@ You can use Spark SQL to delete from TiKV (Tispark master support)
 spark.sql("use tidb_catalog")
 spark.sql("delete from ${database}.${table} where xxx").show
 ```
-See [here](./docs/delete_userguide.md) for more details.
+See [here](https://github.com/pingcap/tispark/blob/master/docs/delete_userguide.md) for more details.
 
 ## Use TiSpark 2.4.x
 > Take the use of spark-shell for example
@@ -118,4 +118,4 @@ customerDF.write
 .mode("append")
 .save()
 ```
-See [here](./docs/datasource_api_userguide.md) for more details.
+See [here](https://github.com/pingcap/tispark/blob/master/docs/datasource_api_userguide.md) for more details.
