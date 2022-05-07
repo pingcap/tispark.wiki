@@ -9,7 +9,7 @@
 TiSpark support stale read with a new configuration `spark.tispark.tidb_snapshot`, this configuration accepts TSO (Timestamp Oracle) and DateTime. 
 - The data type of the configuration is text
 - TSO is a globally unique time service, which is obtained from PD
-- The acceptable DateTime format is "2016-10-08 16:45:26.999". Generally, the DateTime can be set using second precision. for example, "2016-10-08 16:45:26"
+- The acceptable DateTime format is "2016-10-08 16:45:26.999". Generally, the DateTime can be set with second precision. for example, "2016-10-08 16:45:26"
 - The configuration better meet this condition `${now} - ${spark.tispark.tidb_snapshot} + ${sql execution time}) < ${GC lifetime}`, or you may get unexception data
 
 ## Limitation
