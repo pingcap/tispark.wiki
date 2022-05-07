@@ -10,7 +10,7 @@ TiSpark support stale read with a new configuration `spark.tispark.tidb_snapshot
 - The data type of the configuration is text
 - TSO is a globally unique time service, which is obtained from PD
 - The acceptable DateTime format is "2016-10-08 16:45:26.999". Generally, the DateTime can be set using second precision. for example, "2016-10-08 16:45:26"
-- The configuration better meet this condition ${now} - ${spark.tispark.tidb_snapshot} + ${sql execution time}) < ${GC lifetime}, or you may get unexception data
+- The configuration better meet this condition `${now} - ${spark.tispark.tidb_snapshot} + ${sql execution time}) < ${GC lifetime}`, or you may get unexception data
 
 ## Limitation
 - We suggest you don't use DML with stale read, for they need current schema rather than historical schema
