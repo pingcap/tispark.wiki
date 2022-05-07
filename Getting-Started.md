@@ -4,7 +4,7 @@ TiSpark is a third-party jar package for Spark that provides the ability to read
 
 ## How to choose TiSpark version
 
-The latest version of TiSpark is 2.5.0
+The latest version of TiSpark is 2.5.0. You can get TiSpark jar from [maven central](https://search.maven.org/)
 
 | TiSpark version | TiDB、TiKV、PD version | Spark version | Scala version |
 | ---------------  | -------------------- | ------------- | ------------- |
