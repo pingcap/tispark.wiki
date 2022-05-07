@@ -20,7 +20,7 @@ TiSpark support stale read with a new configuration `spark.tispark.tidb_snapshot
 
 
 
-## Example
+## How to use
 #### use with config
 - config `spark.tispark.tidb_snapshot` in spark-default.conf 
 - or you can config when you submit application `spark-submit --conf spark.tispark.tidb_snapshot="2016-10-08 16:45:26"`
