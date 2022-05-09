@@ -6,11 +6,9 @@
 - Stale read only affects Spark-SQL. DataSource API will not be affected, such as `df.write` and `spark.read`
 
 ## New configuration
-TiSpark support stale read with a new configuration `spark.tispark.tidb_snapshot`, this configuration accepts TSO (Timestamp Oracle) and DateTime. 
-- The data type of the configuration is text
-- TSO is a globally unique time service, which is obtained from PD
-- The acceptable DateTime format is "2016-10-08 16:45:26.999". Generally, the DateTime can be set with second precision. for example, "2016-10-08 16:45:26"
-- The configuration better meet this condition `${now} - ${spark.tispark.tidb_snapshot} + ${sql execution time}) < ${GC lifetime}`, or you may get unexception data
+TiSpark support stale read with a new configuration `spark.tispark.stale_read`
+- The configurations accept timestamp which is Long type
+- The configuration better meet this condition `${now} - ${spark.tispark.stale_read} + ${sql execution time}) < ${GC lifetime}`, or you may get unexception data
 
 ## Limitation
 - We suggest you don't use DML with stale read, for they need current schema rather than historical schema
@@ -18,25 +16,21 @@ TiSpark support stale read with a new configuration `spark.tispark.tidb_snapshot
 
 
 
-
-
-
-
 ## How to use
 #### use with config
-- config `spark.tispark.tidb_snapshot` in spark-default.conf 
-- or you can config when you submit application `spark-submit --conf spark.tispark.tidb_snapshot="2016-10-08 16:45:26"`
+- config `spark.tispark.stale_read` in spark-default.conf 
+- or you can config when you submit application `spark-submit --conf spark.tispark.stale_read="2016-10-08 16:45:26"`
 #### use with java/scala code
 you can config `spark.tispark.tidb_snapshot` with different timestamp before every SQL to read different snapshot
 
-To quit stale read, just config with `spark.conf.unset("spark.tispark.tidb_snapshot")` or `spark.conf.set("spark.tispark.tidb_snapshot", "")`
+To quit stale read, just config with `spark.conf.unset("spark.tispark.stale_read")` or `spark.conf.set("spark.tispark.stale_read", "")`
 ```
-spark.conf.set("spark.tispark.tidb_snapshot", "2022-05-06 00:00:05")
+spark.conf.set("spark.tispark.stale_read", "2022-05-06 00:00:05")
 spark.sql("select * from test.t")
 
-spark.conf.set("spark.tispark.tidb_snapshot", "2022-05-06 00:00:10")
+spark.conf.set("spark.tispark.stale_read", "2022-05-06 00:00:10")
 spark.sql("select * from test.t")
 
-spark.conf.set("spark.tispark.tidb_snapshot", "")
+spark.conf.set("spark.tispark.stale_read", "")
 spark.sql("select * from test.t")
 ```
