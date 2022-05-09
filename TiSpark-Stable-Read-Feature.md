@@ -7,7 +7,7 @@
 
 ## New configuration
 TiSpark support stale read with a new configuration `spark.tispark.stale_read`
-- The configurations accept timestamp which is Long type
+- The configurations accept timestamp (ms) which is Long type
 - The configuration better meet this condition `${now} - ${spark.tispark.stale_read} + ${sql execution time}) < ${GC lifetime}`, or you may get unexception data
 
 ## Limitation
@@ -19,16 +19,15 @@ TiSpark support stale read with a new configuration `spark.tispark.stale_read`
 ## How to use
 #### use with config
 - config `spark.tispark.stale_read` in spark-default.conf 
-- or you can config when you submit application `spark-submit --conf spark.tispark.stale_read="2016-10-08 16:45:26"`
+- or you can config when you submit application `spark-submit --conf spark.tispark.stale_read=1651766410000`
 #### use with java/scala code
-you can config `spark.tispark.tidb_snapshot` with different timestamp before every SQL to read different snapshot
-
-To quit stale read, just config with `spark.conf.unset("spark.tispark.stale_read")` or `spark.conf.set("spark.tispark.stale_read", "")`
+you can config `spark.tispark.stale_read` with different time before every SQL. To quit stale read, just config with `spark.conf.unset("spark.tispark.stale_read")` or `spark.conf.set("spark.tispark.stale_read", "")`
 ```
-spark.conf.set("spark.tispark.stale_read", "2022-05-06 00:00:05")
+val spark = SparkSession.builder.config(sparkConf).getOrCreate()
+spark.conf.set("spark.tispark.stale_read", 1651766410000L) //"2022-05-06 00:00:10"
 spark.sql("select * from test.t")
 
-spark.conf.set("spark.tispark.stale_read", "2022-05-06 00:00:10")
+spark.conf.set("spark.tispark.stale_read", 1651766420000L) //"2022-05-06 00:00:20"
 spark.sql("select * from test.t")
 
 spark.conf.set("spark.tispark.stale_read", "")
