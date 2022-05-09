@@ -31,10 +31,10 @@ you can config `spark.tispark.tidb_snapshot` with different timestamp before eve
 
 To quit stale read, just config with `spark.conf.unset("spark.tispark.tidb_snapshot")` or `spark.conf.set("spark.tispark.tidb_snapshot", "")`
 ```
-spark.conf.set("spark.tispark.tidb_snapshot", "2021-02-01 00:00:05")
+spark.conf.set("spark.tispark.tidb_snapshot", "2022-05-06 00:00:05")
 spark.sql("select * from test.t")
 
-spark.conf.set("spark.tispark.tidb_snapshot", "2021-02-01 00:00:10")
+spark.conf.set("spark.tispark.tidb_snapshot", "2022-05-06 00:00:10")
 spark.sql("select * from test.t")
 
 spark.conf.set("spark.tispark.tidb_snapshot", "")
