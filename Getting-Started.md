@@ -1,5 +1,5 @@
 ## Use TiSpark >= 2.5
-> Take the use of spark-shell for example, make sure you have deployed Spark.
+> Take the use of spark-shell for example, make sure you have deployed Spark and [get the TiSpark](https://github.com/pingcap/tispark/wiki/Getting-TiSpark)
 
 ### Start spark-shell
 TO use Tispark in Spark shell
