@@ -1,7 +1,7 @@
 ## How to test
 We need to deploy the TiDB cluster before running tests
 
-- It is highly recommended to use [TiUP](https://docs.pingcap.com/zh/tidb/stable/tiup-documentation-guide) to set up the TiDB cluster which allows you to run tests across different platforms.
+- You can use [TiUP](https://docs.pingcap.com/zh/tidb/stable/tiup-documentation-guide) to set up the TiDB cluster which allows you to run tests across different platforms.
 
 - You can also use [docker-compose](https://docs.docker.com/compose/) 
 
