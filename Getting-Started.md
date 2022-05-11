@@ -1,34 +1,3 @@
-## What is TiSpark
-
-TiSpark is a third-party jar package for Spark that provides the ability to read/write TiKV
-
-## Getting TiSpark
-First of all, choose the TiSpark version:
-| TiSpark version | TiDB、TiKV、PD version | Spark version | Scala version |
-| ---------------  | -------------------- | ------------- | ------------- |
-| 2.4.x-scala_2.11 | 5.x，4.x             | 2.3.x，2.4.x   | 2.11          |
-| 2.4.x-scala_2.12 | 5.x，4.x             | 2.4.x         | 2.12          |
-| 2.5.x            | 5.x，4.x             | 3.0.x，3.1.x   | 2.12          |
-- TiSpark 2.4.3, 2.5.0 is the latest stable version, which is highly recommended.
-- Spark < 2.3 is not supported anymore. if your spark version is below 2.3, follow this [document](https://github.com/pingcap/tispark/blob/master/docs/userguide_spark2.1.md) to use another version of TiSpark
-
-Then get the TiSpark jar from 
-- get from [maven central](https://search.maven.org/) with the keyword `tispark-assembly`
-- get from [TiSpark releases](https://github.com/pingcap/tispark/releases)
-- build from source with the steps below
-
-Currently, java8 is the only choice to build TiSpark, run mvn -version to check.
-```
-git clone https://github.com/pingcap/tispark.git
-```
-Run the following command under the TiSpark root directory:
-
-```
-// add -Dmaven.test.skip=true to skip the tests
-mvn clean install -Dmaven.test.skip=true
-```
-
-
 ## Use TiSpark >= 2.5
 > Take the use of spark-shell for example, make sure you have deployed Spark.
 
