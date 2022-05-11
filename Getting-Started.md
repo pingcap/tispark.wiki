@@ -1,8 +1,8 @@
 ## Use TiSpark >= 2.5
-> Take the use of spark-shell for example, make sure you have deployed Spark and [get the TiSpark](https://github.com/pingcap/tispark/wiki/Getting-TiSpark)
+> Take the use of spark-shell for example, make sure you have deployed Spark and [getted the TiSpark](https://github.com/pingcap/tispark/wiki/Getting-TiSpark)
 
 ### Start spark-shell
-TO use Tispark in Spark shell
+TO use Tispark in spark-shell
 
 1. Add the following configuration in `spark-defaults.conf`
 ```
