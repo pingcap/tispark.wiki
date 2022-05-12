@@ -7,6 +7,7 @@
 | DataFrame reads                   | &#10004;      | &#10004;      | &#10004;       |
 | SQL show databases                | &#10004;      | &#10004;      | &#10004;       |
 | SQL show tables                   |&#10004;       | &#10004;      | &#10004;       |
+| SQL auth                          ||&#10004;|&#10004;|
 
 ## Read 
 you can read with both SQL select and DataFrame reads
