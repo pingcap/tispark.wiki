@@ -1,7 +1,7 @@
 ## How to test
 We need to deploy the TiDB cluster which allows us to run tests across different platforms.
 
-- You can use [TiUP](https://docs.pingcap.com/zh/tidb/stable/tiup-documentation-guide) to set up the TiDB cluster
+- You can use [TiUP](https://docs.pingcap.com/zh/tidb/stable/tiup-documentation-guide) to set up the TiDB cluster. Please set the TiDB configuration `index-limit = 512` to run the tests. As fir the other configuration, you can refer [here](https://github.com/pingcap/tispark/tree/master/config)
 
 - You can also use [docker-compose](https://docs.docker.com/compose/) 
 
