@@ -5,23 +5,40 @@
 | SQL delete from with tidb_catalog |               |               | &#10004;       |
 | DataFrame append                  | &#10004;      | &#10004;      | &#10004;       |
 | DataFrame reads                   | &#10004;      | &#10004;      | &#10004;       |
+| SQL show databases                | &#10004;      | &#10004;      | &#10004;       |
+| SQL show tables                   |&#10004;       | &#10004;      | &#10004;       |
 
-### View
+## Read 
+you can read with both SQL select and DataFrame reads
 
-TiDB starts to support `view` since `tidb-3.0`.
+#### Push down
+TiSpark can push down some operators to TiKV
+- predicate
+- aggregate
 
-TiSpark currently **does not support** `view`. Users are not be able to observe or access data through `view` with TiSpark.
+> need to be described more clearly
 
-### Table Partition
+#### Table Partition
 
 `tidb-3.0` supports both `Range Partition` and `Hash Partition`.
 
 TiSpark currently supports `Range Partition` and `Hash Partition`. Users can select data from the `Range Partition` table and the `Hash Partition` table through TiSpark.
 
-In most cases, TiSpark use a full table scan on partition tables. Only in certain cases, TiSpark applies partition pruning. For more details, see [here](./docs/userguide.md).
+In most cases, TiSpark use a full table scan on partition tables. Only in certain cases, TiSpark applies partition pruning. For more details, see [here](https://github.com/pingcap/tispark/blob/master/docs/userguide.md#reading-partition-table-from-tidb).
 
-### Expression Index
+#### Expression Index
 
 `tidb-5.0` supports `Expression Index`.
 
 TiSpark currently supports retrieving data from table with `Expression Index`, but the `Expression Index` will not be used by the planner of TiSpark.
+
+#### TiFlash
+TiSpark can read from TiFlash with the configuration `spark.tispark.isolation_read_engines`
+
+#### not supported
+- 
+
+## write
+you can only write to TiDB with DataFrame append now
+#### not supported
+- write to the partition table
