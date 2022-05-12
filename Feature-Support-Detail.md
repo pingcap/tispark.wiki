@@ -35,10 +35,10 @@ TiSpark currently supports retrieving data from table with `Expression Index`, b
 #### TiFlash
 TiSpark can read from TiFlash with the configuration `spark.tispark.isolation_read_engines`
 
-#### not supported
+#### Not supported
 - 
 
-## write
+## Write
 you can only write to TiDB with DataFrame append now
-#### not supported
+#### Not supported
 - write to the partition table
