@@ -17,6 +17,10 @@ spark.sql.catalog.tidb_catalog.pd.addresses  ${your_pd_adress}
 spark-shell --jars tispark-assembly-{version}.jar
 ```
 
+### Get TiSpark version
+`spark.sql("select ti_version()").collect`
+
+
 ### Read with TiSpark
 You can use Spark SQL to read from TiKV
 ```scala
@@ -73,6 +77,9 @@ spark.tispark.pd.addresses  ${your_pd_adress}
 ```
 spark-shell --jars tispark-assembly-{version}.jar
 ```
+
+### Get TiSpark version
+`spark.sql("select ti_version()").collect`
 
 ### Read with TiSpark
 You can use Spark SQL to read from TiKV
