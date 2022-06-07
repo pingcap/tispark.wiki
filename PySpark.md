@@ -21,4 +21,38 @@ TODO
 - Spark 3.0 之后, [SPARK-25003] 已被解决，我们可以放心大胆的直接使用 pyspark 了
 
 
-### 不使用 pytispark
+### 不使用 pytispark (Spark >= 3.0)
+> 使用方式与 spark-shell 基本一致，spark-shell 的使用见[这里](https://github.com/pingcap/tispark/wiki/Getting-Started)
+1. 配置 spark-defaults.conf
+```
+spark.sql.extensions  org.apache.spark.sql.TiExtensions
+spark.tispark.pd.addresses  ${your_pd_adress}
+spark.sql.catalog.tidb_catalog  org.apache.spark.sql.catalyst.catalog.TiCatalog
+spark.sql.catalog.tidb_catalog.pd.addresses  ${your_pd_adress}
+```
+2. 启动 pyspark
+```
+pyspark --jars tispark-assembly-{version}.jar
+```
+
+3. Read
+```
+spark.sql("use tidb_catalog")
+spark.sql("select count(*) from ${database}.${table}").show()
+```
+
+4. Write
+```
+df1 = spark.sql("select * from ${src_database}.${src_table}").show()
+
+df1.write
+.format("tidb")
+.option("database", ${target_database})
+.option("table", ${target_table})
+.option("tidb.addr","127.0.0.1")
+.option("tidb.password","")
+.option("tidb.port","4000")
+.option("tidb.user","root")
+.mode("append")
+.save()
+```
