@@ -40,3 +40,8 @@ TiSpark can read from TiFlash with the configuration `spark.tispark.isolation_re
 you can only write to TiDB with DataFrame append now
 #### Not supported
 - write to the partition table
+
+## Feature List
+- [Stale read](https://github.com/pingcap/tispark/blob/master/docs/stale_read.md)
+- [TiSpark authorization](https://github.com/pingcap/tispark/blob/master/docs/authorization_userguide.md)
+- [TiSpark delete](https://github.com/pingcap/tispark/blob/master/docs/delete_userguide.md)
