@@ -117,7 +117,7 @@ spark.sql("select count(*) from t").show()
 ```
 spark-submit --jars tispark-${name_with_version}.jar test.py
 ```
-参考[这里](https://github.com/pingcap/tispark/tree/master/python)
+详情参考[这里](https://github.com/pingcap/tispark/tree/master/python)
 
 ### 使用 pytispark (Spark < 2.3)
-参考[这里](https://github.com/pingcap/tispark/blob/master/python/README_spark2.1.md)
+详情参考[这里](https://github.com/pingcap/tispark/blob/master/python/README_spark2.1.md)
