@@ -22,7 +22,7 @@ TODO
 
 
 ### 不使用 pytispark (Spark >= 3.0)
-> 使用方式与 spark-shell 基本一致，spark-shell 的使用见[这里](https://github.com/pingcap/tispark/wiki/Getting-Started)
+> 以 pyspark 为例，使用方式与 spark-shell 基本一致，spark-shell 的使用见[这里](https://github.com/pingcap/tispark/wiki/Getting-Started)
 1. 配置 spark-defaults.conf
 ```
 spark.sql.extensions  org.apache.spark.sql.TiExtensions
@@ -58,7 +58,7 @@ df1.write
 ```
 
 ### 不使用 pytispark (Spark 2.3 2.4)
-> 以 Spark 2.4.2 与 tispark-assembly-2.4.3-scala_2.12.jar 为例
+> pyspark 无需 pytispark 。以 Spark 2.4.2 与 tispark-assembly-2.4.3-scala_2.12.jar 为例
 1. 配置 spark-defaults.conf
 
 ```
@@ -117,3 +117,7 @@ spark.sql("select count(*) from t").show()
 ```
 spark-submit --jars tispark-${name_with_version}.jar test.py
 ```
+参考[这里](https://github.com/pingcap/tispark/tree/master/python)
+
+### 使用 pytispark (Spark < 2.3)
+参考[这里](https://github.com/pingcap/tispark/blob/master/python/README_spark2.1.md)
