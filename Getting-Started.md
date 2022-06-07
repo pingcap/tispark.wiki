@@ -36,8 +36,7 @@ val tidbOptions: Map[String, String] = Map(
   "tidb.addr" -> "127.0.0.1",
   "tidb.password" -> "",
   "tidb.port" -> "4000",
-  "tidb.user" -> "root",
-  "spark.tispark.pd.addresses" -> "127.0.0.1:2379"
+  "tidb.user" -> "root"
 )
 
 val customerDF = spark.sql("select * from customer limit 100000")
@@ -95,8 +94,7 @@ val tidbOptions: Map[String, String] = Map(
   "tidb.addr" -> "127.0.0.1",
   "tidb.password" -> "",
   "tidb.port" -> "4000",
-  "tidb.user" -> "root",
-  "spark.tispark.pd.addresses" -> "127.0.0.1:2379"
+  "tidb.user" -> "root"
 )
 
 val customerDF = spark.sql("select * from customer limit 100000")
