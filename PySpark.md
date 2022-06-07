@@ -99,6 +99,7 @@ Spark 2.3 的修改方式可能不同，参考[这里](https://github.com/pingca
 
 ### 使用 pytispark (Spark 2.3 2.4)
 > 当你使用 spark 2.3 或 2.4 且使用 spark-sumbit 时，你也同时需要 pytispark
+
 1. Use `pip install pytispark` to install pytispark
 
 2. Create a Python file named test.py as below:
@@ -113,7 +114,13 @@ ti.tidbMapDatabase("test")
 spark.sql("select count(*) from t").show()
 ```
 
-3. sumbit
+3. 配置 spark-defaults.conf
+
+```
+spark.sql.extensions  org.apache.spark.sql.TiExtensions
+spark.tispark.pd.addresses  ${your_pd_adress}
+```
+4. sumbit
 ```
 spark-submit --jars tispark-${name_with_version}.jar test.py
 ```
