@@ -16,12 +16,10 @@
 - Fix the wrong result of _tidb_rowid [#2270](https://github.com/pingcap/tispark/pull/2270)
 - Fix set catalog throw NoSuchElementException [#2220](https://github.com/pingcap/tispark/pull/2220)
 - Delete unused configuration `spark.tispark.statistics.auto_load` [#2300](https://github.com/pingcap/tispark/pull/2300)
-- Fix bit pushdown bug(#2253?)
 - Bump guava from 26.0-android to 29.0-android [#2340](https://github.com/pingcap/tispark/pull/2340)
 - Fix sum not push down bug [#2314](https://github.com/pingcap/tispark/pull/2314)
 - Bump mysql connector from 5.1.44 to 5.1.49 [#2367](https://github.com/pingcap/tispark/pull/2367)
 
 # Doc
-- Some docs have been moved to the wiki.
 - Add limitation: new collations are not supported [#2238](https://github.com/pingcap/tispark/pull/2238)
 - Update communication channels [#2228](https://github.com/pingcap/tispark/pull/2228)
