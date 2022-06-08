@@ -11,14 +11,15 @@
 
 # Fixes
 - Fix limit not push down bug [#2329](https://github.com/pingcap/tispark/pull/2329)
-- Fix ClassCastException when cluster index with type Timestamp and Date [#2319](https://github.com/pingcap/tispark/pull/2319)
-- Bump jackson-databind from 2.9.10.8 to 2.12.6.1 [#2285](https://github.com/pingcap/tispark/pull/2285)
-- Fix the wrong result of _tidb_rowid [#2270](https://github.com/pingcap/tispark/pull/2270)
-- Fix set catalog throw NoSuchElementException [#2220](https://github.com/pingcap/tispark/pull/2220)
-- Delete unused configuration `spark.tispark.statistics.auto_load` [#2300](https://github.com/pingcap/tispark/pull/2300)
-- Bump guava from 26.0-android to 29.0-android [#2340](https://github.com/pingcap/tispark/pull/2340)
 - Fix sum not push down bug [#2314](https://github.com/pingcap/tispark/pull/2314)
-- Bump mysql connector from 5.1.44 to 5.1.49 [#2367](https://github.com/pingcap/tispark/pull/2367)
+- Fix the wrong result of _tidb_rowid when set `spark.tispark.show_rowid=true` [#2270](https://github.com/pingcap/tispark/pull/2270)
+- Avoid ClassCastException when cluster index with type Timestamp and Date [#2319](https://github.com/pingcap/tispark/pull/2319)
+- Avoid throw NoSuchElementException when set catalog [#2220](https://github.com/pingcap/tispark/pull/2220)
+- Delete unused configuration `spark.tispark.statistics.auto_load` [#2300](https://github.com/pingcap/tispark/pull/2300)
+- Upgrade jackson-databind from 2.9.10.8 to 2.12.6.1 [#2285](https://github.com/pingcap/tispark/pull/2285)
+- Upgrade mysql connector from 5.1.44 to 5.1.49 [#2367](https://github.com/pingcap/tispark/pull/2367)
+- Upgrade guava from 26.0-android to 29.0-android [#2340](https://github.com/pingcap/tispark/pull/2340)
+- Improve retry logical in write so that it will not retry in some scenarios [#2279]https://github.com/pingcap/tispark/pull/2279
 
 # Doc
 - Add limitation: new collations are not supported [#2238](https://github.com/pingcap/tispark/pull/2238)
