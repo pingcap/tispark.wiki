@@ -1,6 +1,6 @@
 # Highlights
 - TiSpark without catalog plugin is no more supported. You must configure catalog configs and use tidb_catalog now [#2252](https://github.com/pingcap/tispark/pull/2252)
-- TiSpark's jar has new naming rules like `tispark-assembly-{$spark_version}_{$scala_version}:{$tispark_verison}` [#xxx]
+- TiSpark's jar has new naming rules like `tispark-assembly-{$spark_version}_{$scala_version}:{$tispark_verison}` [#TODO]
 
 # New Feature
 - Support Spark 3.2 [#2287](https://github.com/pingcap/tispark/pull/2287)
