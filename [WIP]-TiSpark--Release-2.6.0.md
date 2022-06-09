@@ -1,6 +1,6 @@
 # Compatibility changes
 - TiSpark without catalog plugin is no more supported. You must configure catalog configs and use tidb_catalog now [#2252](https://github.com/pingcap/tispark/pull/2252)
-- TiSpark's jar has a new naming rule like `tispark-assembly-{$spark_version}_{$scala_version}:{$tispark_verison}` [#TODO]
+- TiSpark's jar has a new naming rule like `tispark-assembly-{$spark_version}_{$scala_version}:{$tispark_verison}` [#2370](https://github.com/pingcap/tispark/pull/2370)
 
 # New Feature
 - Support DELETE statement [#2276](https://github.com/pingcap/tispark/pull/2276)
