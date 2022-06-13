@@ -56,7 +56,7 @@ You can use Spark SQL to delete from TiKV (Tispark master support)
 
 ```
 spark.sql("use tidb_catalog")
-spark.sql("delete from ${database}.${table} where xxx").show
+spark.sql("delete from ${database}.${table} where xxx")
 ```
 See [here](https://github.com/pingcap/tispark/blob/master/docs/delete_userguide.md) for more details.
 
