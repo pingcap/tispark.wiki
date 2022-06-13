@@ -29,3 +29,12 @@ Run the following command under the TiSpark root directory:
 // add -Dmaven.test.skip=true to skip the tests
 mvn clean install -Dmaven.test.skip=true
 ```
+
+### TiSpark jar's Artifact ID
+> The Artifact ID of TiSpark is a bit different in different TiSpark version
+
+| TiSpark version               | Artifact ID                                        |
+| ----------------------------- | -------------------------------------------------- |
+| 2.4.x-${scala_version}, 2.5.0 | tispark-assembly                                   |
+| 2.5.1                         | tispark-assembly-${spark_version}                  |
+| 3.0.x                         | tispark-assembly-${spark_version}_${scala_version} |
