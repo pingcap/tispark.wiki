@@ -60,6 +60,17 @@ spark.sql("delete from ${database}.${table} where xxx")
 ```
 See [here](https://github.com/pingcap/tispark/blob/master/docs/delete_userguide.md) for more details.
 
+
+### Use with spark_catalog
+> you can use multiple catalogs to read from different sources.
+```
+// read from hive
+spark.sql("select * from spark_catalog.default.t").show
+
+// join hive and tidb
+spark.sql("select t1.id,t2.id from spark_catalog.default.t t1 left join tidb_catalog.test.t t2").show
+```
+
 ## Use TiSpark 2.4.x
 > Take the use of spark-shell for example
 
