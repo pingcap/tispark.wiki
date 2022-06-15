@@ -1,14 +1,15 @@
-| Feature Support                   | TiSpark 2.4.x | TiSpark 2.5.x | TiSpark master |
-| --------------------------------- |---------------|---------------|----------------|
-| SQL select without tidb_catalog   | &#10004;      | &#10004;      |                |
-| SQL select with tidb_catalog      |               | &#10004;      | &#10004;       |
-| SQL delete from with tidb_catalog |               |               | &#10004;       |
-| DataFrame append                  | &#10004;      | &#10004;      | &#10004;       |
-| DataFrame reads                   | &#10004;      | &#10004;      | &#10004;       |
-| SQL show databases                | &#10004;      | &#10004;      | &#10004;       |
-| SQL show tables                   |&#10004;       | &#10004;      | &#10004;       |
-| SQL auth                          ||&#10004;|&#10004;|
-
+| Feature Support                   | TiSpark 2.4.x | TiSpark 2.5.x | TiSpark 3.0 | TiSpark master |
+| --------------------------------- | ------------- | ------------- | ----------- | -------------- |
+| SQL select without tidb_catalog   | ✔           | ✔           |             |                |
+| SQL select with tidb_catalog      |               | ✔           | ✔         | ✔            |
+| SQL delete from with tidb_catalog |               |               | ✔         | ✔            |
+| DataFrame append                  | ✔           | ✔           | ✔         | ✔            |
+| DataFrame reads                   | ✔           | ✔           | ✔         | ✔            |
+| SQL show databases                | ✔           | ✔           | ✔         | ✔            |
+| SQL show tables                   | ✔           | ✔           | ✔         | ✔            |
+| SQL auth                          |               | ✔           | ✔         | ✔            |
+| TLS                               |               |               | ✔         | ✔            |
+| DataFrame auth                    |               |               |             | ✔            |
 ## Read 
 you can read with both SQL select and DataFrame reads
 
@@ -43,3 +44,5 @@ You can only write to TiDB with DataFrame append now
 - [Stale read](https://github.com/pingcap/tispark/blob/master/docs/stale_read.md)
 - [TiSpark authorization](https://github.com/pingcap/tispark/blob/master/docs/authorization_userguide.md)
 - [TiSpark delete](https://github.com/pingcap/tispark/blob/master/docs/delete_userguide.md)
+- [TiSpark TLS](https://github.com/pingcap/tispark/blob/master/docs/configuration.md#tls-notes)
+- [TiSpark Telemetry](https://github.com/pingcap/tispark/blob/master/docs/telemetry.md)
