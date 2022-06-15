@@ -7,7 +7,7 @@
 - Support Spark 3.2 [#2287](https://github.com/pingcap/tispark/pull/2287)
 - Support telemetry to collect information [#2316](https://github.com/pingcap/tispark/pull/2316)
 - Support stale read to read historical versions of data [#2322](https://github.com/pingcap/tispark/pull/2322)
-- Support TLS with reload capability [#2306](https://github.com/pingcap/tispark/pull/2306) [#2349](https://github.com/pingcap/tispark/pull/2349) [#2365](https://github.com/pingcap/tispark/pull/2349)
+- Support TLS with reload capability [#2306](https://github.com/pingcap/tispark/pull/2306) [#2349](https://github.com/pingcap/tispark/pull/2349) [#2365](https://github.com/pingcap/tispark/pull/2349) [#2377](https://github.com/pingcap/tispark/pull/2377)
 
 
 # Fixes
