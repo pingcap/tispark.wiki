@@ -2,12 +2,12 @@
 | --------------------------------- | ------------- | ------------- | ----------- | -------------- |
 | SQL select without tidb_catalog   | ✔           | ✔           |             |                |
 | SQL select with tidb_catalog      |               | ✔           | ✔         | ✔            |
-| SQL delete from with tidb_catalog |               |               | ✔         | ✔            |
 | DataFrame append                  | ✔           | ✔           | ✔         | ✔            |
 | DataFrame reads                   | ✔           | ✔           | ✔         | ✔            |
 | SQL show databases                | ✔           | ✔           | ✔         | ✔            |
 | SQL show tables                   | ✔           | ✔           | ✔         | ✔            |
 | SQL auth                          |               | ✔           | ✔         | ✔            |
+| SQL delete from with tidb_catalog |               |               | ✔         | ✔            |
 | TLS                               |               |               | ✔         | ✔            |
 | DataFrame auth                    |               |               |             | ✔            |
 ## Read 
