@@ -1,3 +1,5 @@
+> Main Features
+
 | Feature Support                   | TiSpark 2.4.x | TiSpark 2.5.x | TiSpark 3.0 | TiSpark master |
 | --------------------------------- | ------------- | ------------- | ----------- | -------------- |
 | SQL select without tidb_catalog   | ✔           | ✔           |             |                |
