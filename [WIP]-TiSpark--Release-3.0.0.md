@@ -20,7 +20,7 @@
 - Delete unused configuration `spark.tispark.statistics.auto_load` [#2300](https://github.com/pingcap/tispark/pull/2300)
 - Upgrade jackson-databind from 2.9.10.8 to 2.12.6.1 [#2285](https://github.com/pingcap/tispark/pull/2285)
 - Upgrade guava from 26.0-android to 29.0-android [#2340](https://github.com/pingcap/tispark/pull/2340)
-- Upgrade mysql connector from 5.1.44 to 5.1.49 [#2367](https://github.com/pingcap/tispark/pull/2367)
+- Upgrade mysql-connector-java from 5.1.44 to 5.1.49 [#2367](https://github.com/pingcap/tispark/pull/2367)
 
 
 # Doc
