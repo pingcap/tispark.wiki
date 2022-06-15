@@ -14,7 +14,7 @@
 - Fix the wrong result of _tidb_rowid when set `spark.tispark.show_rowid=true` [#2270](https://github.com/pingcap/tispark/pull/2270)
 - Fix sum not push down bug [#2314](https://github.com/pingcap/tispark/pull/2314)
 - Fix limit not push down bug [#2329](https://github.com/pingcap/tispark/pull/2329)
-- Avoid throw NoSuchElementException when set catalog [#2220](https://github.com/pingcap/tispark/pull/2220)
+- Avoid NoSuchElementException when setting catalog [#2220](https://github.com/pingcap/tispark/pull/2220)
 - Avoid ClassCastException when cluster index with type Timestamp and Date [#2319](https://github.com/pingcap/tispark/pull/2319)
 - Improve retry logic in write so that it will not retry in some scenarios [#2279](https://github.com/pingcap/tispark/pull/2279)
 - Delete unused configuration `spark.tispark.statistics.auto_load` [#2300](https://github.com/pingcap/tispark/pull/2300)
