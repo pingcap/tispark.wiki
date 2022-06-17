@@ -113,6 +113,7 @@ hdfs dfs -put data.csv /
 > you can also use Spark JDBC DataSource to do it, see [here](https://spark.apache.org/docs/latest/sql-data-sources-jdbc.html)
 ```
 import org.apache.spark.sql.types._
+
 // read from hdfs
 val schema = new StructType().add("id",IntegerType).add("name",StringType)
 val df = spark.read.format("csv").option("delimiter","\u0001").schema(schema).load("hdfs://${ip:port}/data.csv")
