@@ -150,6 +150,3 @@ Spark support read from the zipped file in Hadoop directly, take gz file for exa
 val schema = new StructType().add("id",IntegerType).add("name",StringType)
 val df = spark.read.format("csv").option("delimiter","\u0001").schema(schema).load("hdfs://${ip:port}/data.csv.gz")
 ```
-
-## TiSpark insert
-TiSpark 3.0.0 does not support insert Statement
