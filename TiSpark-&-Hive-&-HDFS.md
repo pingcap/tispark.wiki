@@ -78,11 +78,8 @@ select * from tidb_catalog.test.tidb a left join jdbcTable b on a.id = b.id;
 ```
 
 ## TiSpark && HDFS
-
-### write to TiDB from HDFS
-> you can also use Spark JDBC DataSource to do it, see [here](https://spark.apache.org/docs/latest/sql-data-sources-jdbc.html)
-
 1. create TiDB Table 
+
 ```
 CREATE TABLE `test`.`tidb` (
   `id` int(11) NOT NULL, 
@@ -92,24 +89,28 @@ CREATE TABLE `test`.`tidb` (
 ```
 
 2. create data.csv
-create data.csv, take `0x01` delimiter and `\n` newline as example
+
+take `0x01` delimiter and `\n` newline as example
 ```
 2^Ashi
 3^Ayu
 ```
 
 3. load the CSV to hdfs
+
 ```
 hdfs dfs -put data.csv /
 ```
 
 4. start spark-shell
+
 ```
 ./bin/spark-shell --jars tispark-assembly-3.0-2.5.1.jar
 ```
 
-5.write to TiDB from HDFS
+5. write to TiDB from HDFS
 
+> you can also use Spark JDBC DataSource to do it, see [here](https://spark.apache.org/docs/latest/sql-data-sources-jdbc.html)
 ```
 import org.apache.spark.sql.types._
 // read from hdfs
@@ -130,8 +131,8 @@ df.write.format("tidb").options(tidbOptions).option("database", "test").option("
 
 ```
 
-
 6. write to HDFS from TiDB
+
 > you can also use Spark JDBC DataSource to do it, see [here](https://spark.apache.org/docs/latest/sql-data-sources-jdbc.html)
 ```
 // read from tidb
@@ -140,3 +141,14 @@ val df = spark.sql("select * from tidb_catalog.test.tidb")
 // write to hdfs
 df.write.format("csv").option("delimiter","\u0001").save("hdfs://${ip:port}/save") 
 ```
+
+## zip file
+Spark support read from the zipped file in Hadoop directly, take gz file for example:
+
+```
+val schema = new StructType().add("id",IntegerType).add("name",StringType)
+val df = spark.read.format("csv").option("delimiter","\u0001").schema(schema).load("hdfs://${ip:port}/data.csv.gz")
+```
+
+## TiSpark insert
+TiSpark 3.0.0 does not support insert Statement
