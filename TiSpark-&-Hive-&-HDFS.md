@@ -43,6 +43,7 @@ select * from tidb_catalog.test.tidb a left join spark_catalog.default.hive b on
 ```
 
 ## TiSpark && MySQL
+> make sure you have added the mysql-connector-java into spark jars.
 
 1. create TiDB table with JDBC
 ```
@@ -71,7 +72,7 @@ CREATE TABLE `test`.`mysql`(
 ```
 CREATE TEMPORARY VIEW jdbcTable USING jdbc OPTIONS(url "jdbc:mysql://127.0.0.1:3306/test?useSSL=false",dbtable "mysql",user 'root', password 'password');
 ```
-3. select from TiDB and MySQL
+5. select from TiDB and MySQL
 ```
 select * from tidb_catalog.test.tidb a left join jdbcTable b on a.id = b.id;
 ```
