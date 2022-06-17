@@ -76,3 +76,5 @@ CREATE TEMPORARY VIEW jdbcTable USING jdbc OPTIONS(url "jdbc:mysql://127.0.0.1:3
 ```
 select * from tidb_catalog.test.tidb a left join jdbcTable b on a.id = b.id;
 ```
+
+## TiSpark && HDFS
