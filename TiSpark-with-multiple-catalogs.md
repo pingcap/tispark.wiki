@@ -1,4 +1,4 @@
-This article introduces how to use TiSpark with hive and hdfs
+This article introduces how to use TiSpark with multiple catalogs, take hive for example.
 
 ## Version
 
@@ -15,7 +15,7 @@ spark.sql.catalog.tidb_catalog  org.apache.spark.sql.catalyst.catalog.TiCatalog
 spark.sql.catalog.tidb_catalog.pd.addresses  ${your_pd_adress}
 ```
 
-## TiSpark & Hive
+## Use TiSpark with Hive
 
 1. Create TiDB table with JDBC
 ```
@@ -42,7 +42,7 @@ insert into spark_catalog.default.hive values(1,'male');
 select * from tidb_catalog.test.tidb a left join spark_catalog.default.hive b on a.id = b.id
 ```
 
-## TiSpark & MySQL
+## Use TiSpark with MySQL
 > make sure you have added the mysql-connector-java into spark jars.
 
 1. create TiDB table with JDBC
