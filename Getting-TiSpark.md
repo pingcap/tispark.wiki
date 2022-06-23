@@ -28,6 +28,8 @@ Run the following command under the TiSpark root directory:
 ```
 // add -Dmaven.test.skip=true to skip the tests
 mvn clean install -Dmaven.test.skip=true
+// or you can add properties to specify spark version
+mvn clean install -Dmaven.test.skip=true -Pspark3.2.1
 ```
 
 ### TiSpark jar's Artifact ID
