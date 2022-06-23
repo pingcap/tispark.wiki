@@ -11,7 +11,7 @@ TiSpark is a third-party jar package for Spark that provides the ability to read
 | 2.4.x-scala_2.12 | 5.x, 4.x             | 2.4.x         | 2.12          |
 | 2.5.x            | 5.x, 4.x             | 3.0.x, 3.1.x   | 2.12          |
 | 3.0.x            | 5.x, 4.x             | 3.0.x, 3.1.x, 3.2.x|2.12|
-- TiSpark 2.4.3, 2.5.1, 3.0.0 is the latest stable version, which is highly recommended.
+- TiSpark 2.4.3, 2.5.1, 3.0.1 is the latest stable version, which is highly recommended.
 - Spark < 2.3 is not supported anymore. if your spark version is below 2.3, follow this [document](https://github.com/pingcap/tispark/blob/master/docs/userguide_spark2.1.md) to use another version of TiSpark
 
 ### Get TiSpark jar
