@@ -85,9 +85,20 @@ Some queries are not compatible with Spark SQL
 - change all the `date_add(start_date, interval 30 day)` to `date_add(start_date, 30)`
 - change alias from 'name' to \`name\`
 
-## Select BenchMark
+## BenchMark
 Execute 99 TPC-DS query on 50G Data
 |         storage    | total time(s)       |
 | ------------------ | ------------------  |
 | TiSpark on TiKV    | 7504                |
 | TiSpark on TiFlash | 2928 (Q5 Fail)      | 
+
+#  TPC-DS with large data
+
+## BenchMark
+
+| data | tiflash on tidb | tiflash on tispark | env                    |
+| ---- | --------------- | ------------------ | ---------------------- |
+| 1T   | 1672.783        | 4673.186           | 80C 512G+2*960SSD * 9  |
+| 3T   | 1315.159        | 6162.302           | ARM 80C 512G+SSD * 6   |
+| 5T   | 1947.046        | 6162.302           | 80C 512G+2*960SSD * 10 |
+
