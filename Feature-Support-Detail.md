@@ -20,7 +20,25 @@ TiSpark can push down some operators to TiKV
 - predicate
 - aggregate
 
-> need to be described more clearly
+#### Aggregate
+The following aggregate can be pushed down
+- Min
+- Max
+- Count
+- Sum
+- Avg
+
+
+|       | push down types                                                  | comment                                  |
+| ----- | -------------------------------------------------------------- | ---------------------------------------- |
+| sum   | smallint,bigint,decimal,mediumint,real,tinyint,int,double,year | Spark JDBC does not support sum(year)         |
+| count | only set can not be pushed down                                | Count(col1,col2,...) will not be pushed down |
+| avg   | smallint,bigint,decimal,mediumint,real,tinyint,int,double,year | Spark JDBC does not support avg(year)  
+
+- Sum(float) can't be pushed down because Spark will cast float to double, but `cast` can't be pushed down in TiSpark.
+- Count(set) can't be pushed down because TiKV does not support set type.
+- Count(col1,col2,...) can't be pushed down because TiDB/TiKV does not support Count(col1,col2,...).
+- Avg can be pushed down when both the sum and count can be pushed down.
 
 #### Table Partition
 
