@@ -2,6 +2,25 @@
 
 TiSpark is a third-party jar package for Spark that provides the ability to read/write TiKV
 
+## Getting mysql-connector-j
+We can not provide the `mysql-connector-java` dependency because of the limit of the GPL license.
+
+The following version of TiSpark's Jar will no longer include `mysql-connector-java`.
+- TiSpark > 3.0.1 for TiSpark 3.0.x
+- TiSpark > 2.5.1 for TiSpark 2.5.x
+- TiSpark > 2.4.3 for TiSpark 2.4.x
+
+TiSpark needs `mysql-connector-java` for writing and auth. Please import `mysql-connector-java` manually when you need to write or auth.
+
+- you can import it by putting the jar into spark jars file
+
+- you can also import it when you submit spark job like
+```
+spark-submit --jars tispark-assembly-3.0_2.12-3.1.0-SNAPSHOT.jar,mysql-connector-java-8.0.29.jar
+```
+
+ 
+
 ## Getting TiSpark Jar
 
 ### Choose the version of TiSpark
