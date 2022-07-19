@@ -10,7 +10,7 @@ The following version of TiSpark's Jar will no longer include `mysql-connector-j
 - TiSpark > 2.5.1 for TiSpark 2.5.x
 - TiSpark > 2.4.3 for TiSpark 2.4.x
 
-TiSpark needs `mysql-connector-java` for writing and auth. Please import `mysql-connector-java` manually when you need to write or auth.
+Now, TiSpark needs `mysql-connector-java` for writing and auth. Please import `mysql-connector-java` manually when you need to write or auth.
 
 - you can import it by putting the jar into spark jars file
 
