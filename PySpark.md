@@ -95,7 +95,7 @@ df1.write
 .save()
 ```
 
-Spark 2.3 的修改方式可能不同，参考[这里](https://github.com/pingcap/tispark/tree/master/python)
+Spark 2.3 的修改方式可能不同，参考[这里](https://github.com/pingcap/tispark/tree/release-3.0/python)
 
 ### 使用 pytispark (Spark 2.3 2.4)
 > 当你使用 spark 2.3 或 2.4 且使用 spark-sumbit 时，你也同时需要 pytispark
@@ -124,7 +124,7 @@ spark.tispark.pd.addresses  ${your_pd_adress}
 ```
 spark-submit --jars tispark-${name_with_version}.jar test.py
 ```
-详情参考[这里](https://github.com/pingcap/tispark/tree/master/python)
+详情参考[这里](https://github.com/pingcap/tispark/tree/release-3.0/python)
 
 ### 使用 pytispark (Spark < 2.3)
-详情参考[这里](https://github.com/pingcap/tispark/blob/master/python/README_spark2.1.md)
+详情参考[这里](https://github.com/pingcap/tispark/blob/release-3.0/python/README_spark2.1.md)
