@@ -1,3 +1,5 @@
+https://github.com/pingcap/tispark/blob/master/docs/dev/tispark_development_guide.md
+
 ## How to test
 We need to deploy the TiDB cluster which allows us to run tests across different platforms.
 
