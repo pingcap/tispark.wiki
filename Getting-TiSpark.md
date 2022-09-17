@@ -29,7 +29,8 @@ spark-submit --jars tispark-assembly-3.0_2.12-3.1.0-SNAPSHOT.jar,mysql-connector
 | 2.4.x-scala_2.12 | 5.x, 4.x             | 2.4.x         | 2.12          |
 | 2.5.x            | 5.x, 4.x             | 3.0.x, 3.1.x   | 2.12          |
 | 3.0.x            | 5.x, 4.x             | 3.0.x, 3.1.x, 3.2.x|2.12|
-- TiSpark 2.4.3, 2.5.1, 3.0.1 is the latest stable version, which is highly recommended.
+| 3.1.x            | 6.x, 5.x, 4.x             | 3.0.x, 3.1.x, 3.2.x, 3.3.x|2.12|
+- TiSpark 2.4.3, 2.5.2, 3.0.2,3.1.0 is the latest stable version, which is highly recommended.
 - Spark < 2.3 is not supported anymore. if your spark version is below 2.3, follow this [document](https://github.com/pingcap/tispark/blob/master/docs/userguide_spark2.1.md) to use another version of TiSpark
 
 ### Get TiSpark jar
@@ -58,3 +59,4 @@ mvn clean install -Dmaven.test.skip=true -Pspark3.2.1
 | 2.4.x-${scala_version}, 2.5.0 | tispark-assembly                                   |
 | 2.5.1                         | tispark-assembly-${spark_version}                  |
 | 3.0.x                         | tispark-assembly-${spark_version}_${scala_version} |
+| 3.1.x                         | tispark-assembly-${spark_version}_${scala_version} |
