@@ -1,1 +1,0 @@
-https://github.com/pingcap/tispark/blob/master/docs/configuration.md
