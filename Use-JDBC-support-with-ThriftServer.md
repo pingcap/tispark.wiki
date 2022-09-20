@@ -1,5 +1,3 @@
-# Use JDBC support with ThriftServer
-
 You can use Spark Shell or Spark SQL without JDBC support. However, JDBC support is required for tools like beeline. JDBC support is provided by Thrift server. To use Spark's Thrift server, run:
 
 {{< copyable "shell-regular" >}}
