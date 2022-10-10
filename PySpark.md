@@ -43,8 +43,7 @@ spark.sql("select count(*) from ${database}.${table}").show()
 
 4. Write
 ```
-df1 = spark.sql("select * from ${src_database}.${src_table}").show()
-
+df1 = spark.sql("select * from ${src_database}.${src_table}")
 df1.write
 .format("tidb")
 .option("database", ${target_database})
